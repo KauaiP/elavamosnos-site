@@ -1,0 +1,241 @@
+# =========================================================
+# Painel de edição do site (Decap CMS)
+# Acesse: https://www.elavamosnosviagens.com.br/admin/
+# =========================================================
+backend:
+  name: git-gateway
+  branch: main
+
+# Para testar no computador: rode "npx decap-server" na pasta do site
+local_backend: true
+
+locale: pt
+site_url: https://www.elavamosnosviagens.com.br
+display_url: https://www.elavamosnosviagens.com.br
+logo_url: /images/brand/logo-icone.png
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  # ---------------------------------------------------------
+  - name: pacotes
+    editor: { preview: false }
+    label: "Pacotes de viagem"
+    description: "Adicione, edite ou remova pacotes. Altere preços, fotos e roteiros."
+    files:
+      - name: lista
+        label: "Lista de pacotes"
+        file: data/pacotes.json
+        fields:
+          - label: "Pacotes"
+            name: pacotes
+            widget: list
+            label_singular: "pacote"
+            summary: "{{fields.titulo}} — R$ {{fields.preco}}"
+            collapsed: true
+            fields:
+              - { label: "Título", name: titulo, widget: string }
+              - { label: "Identificador (endereço da página, sem espaços nem acentos)", name: id, widget: string, pattern: ['^[a-z0-9-]+$', "Use apenas letras minúsculas, números e hífens"], hint: "Ex.: serra-gaucha-julho. Não altere depois de publicado." }
+              - { label: "Destino", name: destino, widget: string }
+              - { label: "Região", name: regiao, widget: select, hint: "Filtro de região na página Destinos", options: ["Nordeste", "Sudeste", "Sul", "Rio"] }
+              - { label: "Foto principal", name: imagem, widget: image, hint: "Prefira fotos na horizontal, com pelo menos 1200 px de largura." }
+              - { label: "Preço a partir de (R$)", name: preco, widget: number, value_type: int, min: 0 }
+              - { label: "Preço antigo (R$) — opcional, aparece riscado", name: preco_antigo, widget: number, value_type: int, required: false }
+              - { label: "Número de parcelas", name: parcelas, widget: number, value_type: int, default: 12, min: 1, hint: "Coloque 1 para não mostrar parcelamento." }
+              - { label: "Valor de cada parcela (R$), com juros", name: valor_parcela, widget: number, value_type: float, step: 0.01, min: 0, required: false, hint: "Ex.: 389.90 (use ponto, não vírgula). Deixe vazio para mostrar só 'Parcele em até 12x'." }
+              - { label: "Duração", name: duracao, widget: string, hint: "Ex.: 7 noites" }
+              - { label: "Datas / saídas", name: datas, widget: string, required: false }
+              - { label: "Local de saída", name: saida, widget: string, required: false }
+              - label: "Ocasiões (filtros: pode marcar mais de uma)"
+                name: ocasioes
+                widget: select
+                multiple: true
+                required: false
+                options:
+                  - { label: "Praia", value: "praia" }
+                  - { label: "Serra", value: "serra" }
+                  - { label: "Resorts/Hotéis", value: "resorts" }
+                  - { label: "Excursões Rodoviárias", value: "rodoviarias" }
+                  - { label: "Excursões Aéreas", value: "aereas" }
+              - { label: "Mostrar em “Roteiros em destaque” na home", name: destaque, widget: boolean, default: false }
+              - { label: "Mostrar em “Novidades” (viagem inédita no portfólio)", name: novidade, widget: boolean, default: false }
+              - { label: "Resumo curto", name: resumo, widget: text }
+              - { label: "Descrição completa", name: descricao, widget: markdown, buttons: [bold, italic, link, bulleted-list, numbered-list], editor_components: [] }
+              - label: "Roteiro dia a dia"
+                name: roteiro
+                widget: list
+                required: false
+                summary: "{{fields.dia}} — {{fields.titulo}}"
+                fields:
+                  - { label: "Dia", name: dia, widget: string, hint: "Ex.: Dia 1" }
+                  - { label: "Título", name: titulo, widget: string }
+                  - { label: "Descrição", name: texto, widget: text }
+              - { label: "O que está incluído", name: inclui, widget: list, required: false, field: { label: "Item", name: item, widget: string } }
+              - { label: "Não está incluído", name: nao_inclui, widget: list, required: false, field: { label: "Item", name: item, widget: string } }
+              - { label: "Galeria de fotos", name: galeria, widget: list, required: false, field: { label: "Foto", name: foto, widget: image } }
+
+  # ---------------------------------------------------------
+  - name: paginas
+    editor: { preview: false }
+    label: "Páginas"
+    files:
+      - name: home
+        label: "Página inicial"
+        file: data/home.json
+        fields:
+          - label: "Banners (slideshow do topo)"
+            name: banners
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Título", name: titulo, widget: string }
+              - { label: "Subtítulo", name: subtitulo, widget: string, required: false }
+              - { label: "Imagem", name: imagem, widget: image }
+              - { label: "Texto do botão", name: botao_texto, widget: string, required: false }
+              - { label: "Link do botão", name: link, widget: string, required: false, hint: "Ex.: pacote.html?id=serra-gaucha ou destinos.html" }
+          - { label: "Título da seção Experiências", name: experiencias_titulo, widget: string }
+          - label: "Experiências"
+            name: experiencias
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Título", name: titulo, widget: string }
+              - { label: "Texto", name: texto, widget: text }
+              - { label: "Imagem", name: imagem, widget: image }
+              - { label: "Link", name: link, widget: string, required: false }
+          - { label: "Título da seção Ocasiões", name: ocasioes_titulo, widget: string }
+          - { label: "Texto da seção Ocasiões", name: ocasioes_texto, widget: string }
+          - { label: "Chamada acima de Roteiros em destaque", name: destaques_kicker, widget: string }
+          - { label: "Título de Roteiros em destaque", name: destaques_titulo, widget: string }
+          - { label: "Depoimentos — chamada", name: depoimentos_kicker, widget: string, required: false }
+          - { label: "Depoimentos — título", name: depoimentos_titulo, widget: string, required: false }
+          - label: "Depoimentos de clientes"
+            name: depoimentos
+            widget: list
+            required: false
+            label_singular: "depoimento"
+            summary: "{{fields.nome}}"
+            fields:
+              - { label: "O que o cliente disse", name: texto, widget: text }
+              - { label: "Nome do cliente", name: nome, widget: string }
+              - { label: "Viagem que fez (opcional)", name: viagem, widget: string, required: false }
+          - { label: "Faixa amarela — título (deixe vazio para esconder)", name: faixa_titulo, widget: string, required: false }
+          - { label: "Faixa amarela — texto", name: faixa_texto, widget: string, required: false }
+          - { label: "Faixa amarela — botão", name: faixa_botao, widget: string, required: false }
+
+      - name: ocasioes
+        label: "Ocasiões (Praia, Serra...)"
+        file: data/ocasioes.json
+        fields:
+          - label: "Ocasiões"
+            name: ocasioes
+            widget: list
+            allow_add: false
+            summary: "{{fields.nome}}"
+            fields:
+              - { label: "Nome", name: nome, widget: string }
+              - { label: "Descrição", name: descricao, widget: text }
+              - { label: "Ícone", name: icone, widget: string, hint: "Nome de um ícone de icons.getbootstrap.com, com o prefixo bi- (ex.: bi-sun)" }
+              - { label: "Identificador (não altere)", name: slug, widget: hidden }
+
+      - name: sobre
+        label: "Sobre nós"
+        file: data/sobre.json
+        fields:
+          - { label: "Título", name: titulo, widget: string }
+          - { label: "Subtítulo", name: subtitulo, widget: string }
+          - { label: "Imagem", name: imagem, widget: image }
+          - { label: "Texto", name: texto, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [] }
+          - label: "Números"
+            name: numeros
+            widget: list
+            required: false
+            summary: "{{fields.valor}} {{fields.legenda}}"
+            fields:
+              - { label: "Valor", name: valor, widget: string }
+              - { label: "Legenda", name: legenda, widget: string }
+          - label: "Apresentação do proprietário"
+            name: dono
+            widget: object
+            collapsed: false
+            fields:
+              - { label: "Chamada", name: chamada, widget: string, required: false }
+              - { label: "Nome", name: nome, widget: string }
+              - { label: "Cargo", name: cargo, widget: string, required: false }
+              - { label: "Foto", name: foto, widget: image, hint: "De preferência na vertical (retrato)." }
+              - { label: "Apresentação", name: texto, widget: markdown, buttons: [bold, italic, link], editor_components: [] }
+              - label: "Credenciamentos"
+                name: credenciais
+                widget: list
+                required: false
+                summary: "{{fields.titulo}}"
+                fields:
+                  - { label: "Credenciamento", name: titulo, widget: string }
+                  - { label: "Detalhe (opcional)", name: detalhe, widget: string, required: false }
+          - label: "Diferenciais"
+            name: valores
+            widget: list
+            required: false
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Ícone (bi-...)", name: icone, widget: string }
+              - { label: "Título", name: titulo, widget: string }
+              - { label: "Texto", name: texto, widget: text }
+
+      - name: servico
+        label: "Nosso Serviço (seguro viagem)"
+        file: data/servico.json
+        fields:
+          - { label: "Título", name: titulo, widget: string }
+          - { label: "Subtítulo", name: subtitulo, widget: string }
+          - { label: "Imagem do topo", name: imagem, widget: image }
+          - { label: "Seguro — título", name: seguro_titulo, widget: string }
+          - { label: "Seguro — texto", name: seguro_texto, widget: markdown, buttons: [bold, italic, link, bulleted-list], editor_components: [] }
+          - label: "Coberturas do seguro"
+            name: coberturas
+            widget: list
+            summary: "{{fields.titulo}}: {{fields.valor}}"
+            fields:
+              - { label: "Cobertura", name: titulo, widget: string }
+              - { label: "Valor", name: valor, widget: string }
+          - label: "Benefícios"
+            name: beneficios
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Ícone (bi-...)", name: icone, widget: string }
+              - { label: "Título", name: titulo, widget: string }
+              - { label: "Texto", name: texto, widget: text }
+          - label: "Perguntas frequentes"
+            name: faq
+            widget: list
+            required: false
+            summary: "{{fields.pergunta}}"
+            fields:
+              - { label: "Pergunta", name: pergunta, widget: string }
+              - { label: "Resposta", name: resposta, widget: text }
+
+  # ---------------------------------------------------------
+  - name: configuracoes
+    editor: { preview: false }
+    label: "Configurações"
+    files:
+      - name: contato
+        label: "Contato e redes sociais"
+        file: data/config.json
+        fields:
+          - { label: "Nome da agência", name: nome, widget: string }
+          - { label: "Subtítulo do logo", name: subtitulo, widget: string }
+          - { label: "Frase do rodapé", name: slogan, widget: text }
+          - { label: "WhatsApp (só números, com 55 + DDD)", name: whatsapp, widget: string, pattern: ['^\d{12,13}$', "Ex.: 5522981797656"] }
+          - { label: "WhatsApp (como aparece no site)", name: whatsapp_exibicao, widget: string }
+          - { label: "Mensagem automática do WhatsApp", name: whatsapp_mensagem, widget: string }
+          - { label: "E-mail", name: email, widget: string }
+          - { label: "Endereço", name: endereco, widget: string }
+          - { label: "Link do Google Maps", name: mapa_link, widget: string }
+          - { label: "Horário de atendimento", name: horario, widget: string, required: false }
+          - { label: "Instagram (usuário)", name: instagram_usuario, widget: string }
+          - { label: "Instagram (link)", name: instagram, widget: string }
+          - { label: "Facebook (usuário)", name: facebook_usuario, widget: string }
+          - { label: "Facebook (link)", name: facebook, widget: string }

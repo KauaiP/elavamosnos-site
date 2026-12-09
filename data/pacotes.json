@@ -1,0 +1,628 @@
+{
+  "pacotes": [
+    {
+      "destaque": true,
+      "inclui": [
+        "Passagens aéreas",
+        "Traslados aeroporto–hotel–aeroporto",
+        "Transfers Fortaleza-Icaraizinho-Fortaleza",
+        "02 diárias em Icaraizinho - Pousada Icaraizinho Praia (Café da manhã)",
+        "01 pernoite+ 03 Diárias em Fortaleza- Praiano Hotel (Café da manhã)",
+        "Circuitos Moitas e Caetano em Icaraizinho",
+        "Seguro viagem",
+        "Assistência 24h da nossa equipe ",
+        "Guia credenciado acompanhando o grupo"
+      ],
+      "regiao": "Nordeste",
+      "nao_inclui": [
+        "Passeios em Fortaleza",
+        "Refeições e bebidas",
+        "Despacho de bagagens",
+        "Taxas Turismo"
+      ],
+      "destino": "Fortaleza e Icaraizinho de Amontada",
+      "datas": "18 a 25/08/2027",
+      "descricao": "O Ceará é conhecido por seu litoral de paisagens exuberantes, praias de águas mornas, dunas e vilarejos de pescadores. Neste roteiro, os visitantes terão a oportunidade de conhecer diferentes cenários do estado, combinando passeios de aventura, descanso e contato com a natureza.\n\nA viagem começa com hospedagem em Fortaleza, uma das principais capitais turísticas do Nordeste. Durante a estadia, está previsto um passeio de buggy até Morro Branco, no município de Beberibe, região famosa por suas falésias multicoloridas e pelo impressionante Labirinto das Falésias. É um cenário bastante característico do litoral cearense, com formações naturais esculpidas pela ação do vento e da chuva.\n\nEm seguida, o roteiro segue para Icaraizinho de Amontada, um dos destinos mais encantadores do litoral oeste do Ceará. A região é conhecida por suas praias preservadas, coqueirais, dunas e atmosfera tranquila, ideal para quem deseja aproveitar a natureza longe dos grandes centros turísticos.\n\nDurante a estadia, estão previstos passeios pelas praias de Icaraizinho, Moitas e Caetanos. Cada local apresenta características próprias: Moitas encanta pelo encontro do Rio Aracatiaçu com o mar e seus manguezais, enquanto Caetanos oferece praias mais tranquilas, dunas e paisagens naturais.\n\nOs passeios de buggy permitem explorar a região de maneira mais completa, passando por cenários que misturam praias, dunas e paisagens naturais.\n\nO grande diferencial dessa viagem é justamente a diversidade de experiências: conhecer uma capital nordestina, explorar falésias coloridas e depois desfrutar da tranquilidade de um dos trechos mais bonitos e preservados do litoral cearense.",
+      "preco": 5398,
+      "duracao": "6 noites",
+      "imagem": "/images/uploads/capa.jpg",
+      "novidade": true,
+      "resumo": "Uma viagem para descobrir algumas das paisagens mais bonitas do litoral cearense, combinando a movimentação de Fortaleza com a tranquilidade paradisíaca de Icaraizinho de Amontada, suas dunas, praias e lagoas naturais.",
+      "galeria": [
+        "/images/uploads/icara.jpg",
+        "/images/uploads/i.jpg",
+        "/images/uploads/ii.jpg",
+        "/images/uploads/a.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída para o Rio",
+          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Saída do Rio para Fortaleza",
+          "texto": "- Transfer do hotel Ibis até o aeroporto\n- Saída do Rio\n- Chegada em Fortaleza\n- Check in Praiano Hotel\n- Resto do dia livre"
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Traslado para Icaraizinho",
+          "texto": "Após café da manha, Inicio de Transfers e Traslados em van de 20 lugares categoria turismo (privativo). Uma viagem de aproximadamente 04:30 com paradas até Icaraizinho.\nCheck in na nossa hospedagem com o resto do dia livre.\nPela noite aproveite a bucólica e charmosa cidade de Icaraizinho com restaurantes e música ao vivo."
+        },
+        {
+          "dia": "Dia 4",
+          "titulo": "Passeio",
+          "texto": "Após café da manhã, passeio no circuito Caetano e Moitas.\nRetorno.\nPela noite aproveite a bucólica e charmosa cidade de Icaraizinho com restaurantes e música ao vivo."
+        },
+        {
+          "dia": "Dia 5",
+          "titulo": "Retorno Para Fortaleza",
+          "texto": "Após café da manhã, saíde de retorno para Fortaleza.\nCheck in no hotel e resto do dia Livre."
+        },
+        {
+          "dia": "Dia 6",
+          "titulo": "Livre",
+          "texto": "Aproveite para realizar passeios pelas prais de Fortaleza."
+        },
+        {
+          "dia": "Dia 7",
+          "titulo": "Livre",
+          "texto": "Aproveite para realizar passeios pelas prais de Fortaleza."
+        },
+        {
+          "dia": "Dia 8",
+          "titulo": "Retorno Para Casa",
+          "texto": "Após café da manhã, transfer Out Hotel - aeroporto Fortaleza; transfer Out aeroporto RJ - Cabo Frio.\nRetorno à cidade de origem.\nFim dos nossos serviços."
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras (traslado ao aeroporto) e Rio de Janeiro",
+      "titulo": "Lençóis Cearenses",
+      "ocasioes": [
+        "praia",
+        "aereas"
+      ],
+      "preco_antigo": null,
+      "id": "lencois-cearenses",
+      "parcelas": 12,
+      "valor_parcela": 519
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Passagens aéreas",
+        "Traslados aeroporto–hotel–aeroporto",
+        "Transfers Natal-Galinhos-Natal",
+        "03 Diárias em Natal - Hotel Laguna Ponta Negra (Café da manhã)",
+        "03 Diárias em Galinhos - Amagali Pousada (Café da manhã)",
+        "Passeio de buggy pelas praias de Galinhos",
+        "Passeio de barco com almoço em Galinhos",
+        "Passeio de Charrete para ver o Pôr do Sol em Galinhos",
+        "Seguro viagem",
+        "Assistência 24h de nossa equipe",
+        "Guia credenciado acompanhando o grupo"
+      ],
+      "regiao": "Nordeste",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais",
+        "Despacho de bagagens"
+      ],
+      "destino": "Natal e Galinhos",
+      "datas": "13 a 20/09/2027",
+      "descricao": "O Rio Grande do Norte guarda alguns dos cenários mais interessantes do litoral brasileiro. Neste roteiro, a proposta é explorar tanto os atrativos de sua capital, Natal, quanto a beleza natural de Galinhos, um destino especial para quem aprecia praias preservadas e experiências em contato com a natureza.\n\nA primeira parte da viagem acontece em Natal, cidade conhecida por suas praias, dunas e paisagens litorâneas. O roteiro inclui um city tour, permitindo conhecer os principais pontos turísticos e aspectos culturais da capital potiguar.\n\nTambém está previsto um passeio pelo litoral sul, proporcionando contato com algumas das belas praias da região.\n\nDepois, a viagem segue para Galinhos, um pequeno paraíso localizado no litoral norte do estado. O destino se destaca por sua paisagem singular, com dunas, salinas, manguezais e praias de águas tranquilas.\n\nUm dos grandes destaques é o passeio de barco pela região, que permite contemplar os manguezais, as paisagens das salinas e o encontro entre o rio e o mar. É uma experiência especialmente interessante para observar a natureza e conhecer um lado menos conhecido do litoral nordestino.\n\nO pacote também inclui passeio de buggy em Galinhos, uma oportunidade de explorar as dunas e conhecer diferentes pontos da região de maneira divertida e aventureira.\n\nPara completar a experiência, haverá um passeio de barco com pôr do sol no Rio Potengi, em Natal. O cenário do sol se despedindo sobre as águas proporciona um encerramento especial para a programação.\n\nO diferencial dessa viagem está na combinação entre os atrativos urbanos de Natal e o ambiente rústico e preservado de Galinhos, oferecendo experiências bastante diferentes dentro de um mesmo roteiro.",
+      "preco": 5526,
+      "duracao": "6 noites",
+      "imagem": "/images/uploads/q.jpg",
+      "novidade": true,
+      "resumo": "Uma viagem para descobrir as belezas do Rio Grande do Norte, unindo a estrutura turística de Natal à tranquilidade de Galinhos, um vilarejo cercado por praias, dunas, manguezais e paisagens praticamente intocadas.",
+      "galeria": [
+        "/images/uploads/n.jpg",
+        "/images/uploads/na.jpg",
+        "/images/uploads/nat.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída para o Rio",
+          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Saída do Rio para Natal",
+          "texto": "- Transfer do hotel Ibis para o aeroporto\n- Saída do Rio\n- Chegada em Natal\n- Check in Natal Dunnas Hotel\n- Resto do dia Livre."
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Livre",
+          "texto": "Após café da manha, aproveite o dia Livre para realizar um passeio em Ponta Negra- Natal."
+        },
+        {
+          "dia": "Dia 4",
+          "titulo": "Saída Para Galinhos com Passeio",
+          "texto": "Após café da manha, traslado até Galinhos\n- Check in Pousada Amagali\n- Em horário a combinar Passeio de Charrete para ver o pôr do sol.\n- Resto do dia Livre."
+        },
+        {
+          "dia": "Dia 5",
+          "titulo": "Passeio",
+          "texto": "Após café da manhã, passeio de Barco em Galinhos com almoço incluso\n- Resto do dia livre\n- A noite aproveite a bucólica e charmosa vila com restaurantes e música ao vivo."
+        },
+        {
+          "dia": "Dia 6",
+          "titulo": "Passeio",
+          "texto": "Após café da manhã,  saída Passeio de Buggy em Galinhos."
+        },
+        {
+          "dia": "Dia 7",
+          "titulo": "Retorno para Natal",
+          "texto": "Após café da manhã, Check out em galinhos e retorno a Ponta Negra\n- Resto do dia livre."
+        },
+        {
+          "dia": "Dia 8",
+          "titulo": "Retorno Para o Rio",
+          "texto": "Transfer Out Hotel - aeroporto Natal\n- Transfer Out aeroporto RJ - Cabo Frio\n- Fim dos nossos serviços."
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras (traslado ao aeroporto) e Rio de Janeiro",
+      "titulo": "Segredos Potiguar",
+      "ocasioes": [
+        "praia",
+        "aereas"
+      ],
+      "preco_antigo": null,
+      "id": "segredos-potiguar",
+      "parcelas": 12,
+      "valor_parcela": 532
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Passagens aéreas",
+        "Traslados aeroporto–hotel–aeroporto",
+        "05 Diárias em João Pessoa - Hotel Laguna",
+        "City Tour Centro Histórico",
+        "Passeio Litoral Norte (Catamarã Areia Vermelha e Pôr do sol na praia do Jacaré) ",
+        "Passeio Litoral Sul (Tambaba e Coqueirinho)",
+        "Seguro viagem",
+        "Assistência 24h da nossa equipe",
+        "Guia Credenciado Acompanhando o Grupo"
+      ],
+      "regiao": "Nordeste",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais",
+        "Despacho de bagagens"
+      ],
+      "destino": "João Pessoa",
+      "datas": "18 a 24/10/2027",
+      "descricao": "João Pessoa é um dos destinos mais encantadores do Nordeste brasileiro. A capital paraibana reúne praias de águas mornas, áreas verdes, paisagens naturais preservadas e uma atmosfera tranquila, ideal para quem deseja aproveitar dias de descanso e passeios inesquecíveis.\n\nO roteiro começa com a descoberta do litoral sul, região conhecida por suas praias paradisíacas, falésias, coqueirais e cenários naturais impressionantes.\n\nUm dos grandes destaques da viagem é a visita às piscinas naturais do Seixas. Localizadas em uma área de recifes próxima à costa, elas proporcionam uma experiência diferenciada: o passeio de barco permite chegar a águas cristalinas, onde é possível observar a vida marinha e aproveitar momentos de banho em meio à natureza.\n\nA programação também inclui um city tour por João Pessoa, permitindo conhecer a cidade, seus principais pontos turísticos e sua riqueza histórica e cultural.\n\nNa sequência, o passeio pelo litoral norte apresenta outras paisagens da região, complementando a experiência com praias e cenários de grande beleza.\n\nOutro momento especial será o passeio de barco até Areia Vermelha, um banco de areia que surge em meio ao mar durante a maré baixa, formando uma espécie de ilha temporária de águas rasas e transparentes. É uma das experiências mais conhecidas da região de Cabedelo.\n\nO grande diferencial desse roteiro é a possibilidade de conhecer diferentes trechos do litoral paraibano, combinando praias, piscinas naturais, passeios náuticos e atrações culturais em uma única viagem.",
+      "preco": 5307,
+      "duracao": "5 noites",
+      "imagem": "/images/uploads/jp.jpg",
+      "novidade": true,
+      "resumo": "Uma viagem para conhecer as belezas do litoral paraibano, com praias de águas cristalinas, piscinas naturais, passeios de barco e paisagens que combinam o verde da natureza com o azul do mar.",
+      "galeria": [
+        "/images/uploads/jp.jpg",
+        "/images/uploads/j.jpg",
+        "/images/uploads/jo.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída para o Rio",
+          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Saída do Rio para João Pessoa",
+          "texto": "- transfer do hotel Ibis até o aeroporto\n- Saída do Rio\n- Chegada em João Pessoa\n- Check in Hotel Laguna\n- Resto do dia livre\n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo."
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Passeio",
+          "texto": "Após café da manha, passeio Litoral Norte\n- Litoral Norte (Catamarã Areia Vermelha e Pôr do sol na praia do Jacaré) \n- Retorno \n- Resto do dia livre \n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo"
+        },
+        {
+          "dia": "Dia 4",
+          "titulo": "Passeio",
+          "texto": "- Após café da manha, passeio Litoral Sul (Tambaba e Coqueirinho)\n- Retorno \n- Resto do dia livre \n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo"
+        },
+        {
+          "dia": "Dia 5",
+          "titulo": "Passeio",
+          "texto": "Após Café da Manhã, City Tour Centro Histórico\n- Resto do dia livre "
+        },
+        {
+          "dia": "Dia 6",
+          "titulo": "Livre",
+          "texto": "Dia livre para conhecer João Pessoa"
+        },
+        {
+          "dia": "Dia 7",
+          "titulo": "Retorno ao Rio",
+          "texto": "- Transfer Out Hotel - aeroporto João Pessoa\n\n- Transfer Out aeroporto RJ - Cabo Frio\n\n- Retorno a cidade de origem\n\n- Fim dos nossos serviços."
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras (traslado ao aeroporto) e Rio de Janeiro",
+      "titulo": "Entre o Verde e o Mar",
+      "ocasioes": [
+        "aereas",
+        "praia"
+      ],
+      "preco_antigo": null,
+      "id": "entre-o-verde-e-o-mar",
+      "parcelas": 12,
+      "valor_parcela": 512
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Passagens Aéreas",
+        "Traslado aeroporto-hotel-aeroporto",
+        "Transporte Ida e volta Cabo Frio- aeroportos RJ;   ",
+        "05 Diárias em Barra Grande - BA na Pousada Canto do Sol (café da manhã)",
+        "Passeio em 5 Ilhas + cachoeira de lancha",
+        "Passeio de Jardineira com pôr do Sol na Ponta do Mutá",
+        "Assistência 24 hs de Nossa Equipe",
+        "Guia Credenciado Acompanhando o Grupo",
+        "Seguro Viagem"
+      ],
+      "regiao": "Nordeste",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais"
+      ],
+      "destino": "Penísula de Maraú e Boipeba",
+      "datas": "24 a 30/11/2027",
+      "descricao": "A Península de Maraú é um dos destinos mais especiais do litoral da Bahia. Conhecida por suas praias de águas transparentes, coqueirais, piscinas naturais e paisagens preservadas, a região oferece uma experiência diferenciada para quem busca tranquilidade e contato com a natureza.\n\nUm dos grandes atrativos da península são suas praias, que apresentam cenários variados, desde extensas faixas de areia cercadas por coqueiros até piscinas naturais formadas entre os recifes durante a maré baixa.\n\nO roteiro também prevê um passeio pelas cinco ilhas, proporcionando a oportunidade de conhecer diferentes paisagens e ambientes naturais da região. É uma experiência especialmente interessante para contemplar a diversidade do litoral baiano e aproveitar o contato com o mar.\n\nOutro diferencial é o passeio de jardineira, um meio de transporte tradicional em algumas regiões turísticas da Bahia, que permite percorrer caminhos locais e conhecer melhor os arredores.\n\nA região de Boipeba, também mencionada no título do roteiro, é conhecida por suas praias preservadas, vilarejos tranquilos e rica biodiversidade. É um destino de forte apelo ecológico, com manguezais, coqueirais e piscinas naturais.\n\nA combinação entre esses cenários torna a viagem especialmente atrativa para quem deseja conhecer um lado mais preservado e autêntico do litoral nordestino.",
+      "preco": 5462,
+      "duracao": "5 noites",
+      "imagem": "/images/uploads/m.jpg",
+      "novidade": false,
+      "resumo": "Uma viagem para conhecer algumas das paisagens mais preservadas do litoral baiano, com praias paradisíacas, piscinas naturais, ilhas e passeios em meio à natureza. Uma experiência que combina descanso, aventura e contato com o ambiente natural.",
+      "galeria": [
+        "/images/uploads/ma.jpg",
+        "/images/uploads/mar.jpg",
+        "/images/uploads/mara.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída e chegada",
+          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Saída do Rio para Ilhéus",
+          "texto": "- Transfer do hotel Ibis para o aeroporto\n- Saída do Rio\n- Chegada em Ilhéus e Inicio de Transfers e Traslados (privativo).\n- Chegada a Camamu e embarque lancha rápida até Barra Grande (aproximadamente 30 min travessia)\n- Check in Pousada Canto do Sol\n- Resto do dia livre\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Passeio",
+          "texto": "Após café da manha, passeio de lancha 5 ilhas + cachoeira\n- Retorno a Pousada\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo.\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
+        },
+        {
+          "dia": "Dia 4",
+          "titulo": "Passeio",
+          "texto": "Após café da manha, passeio de Jardineira pelas belas praias com pôr do sol na Ponta do Mutá\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
+        },
+        {
+          "dia": "Dia 5",
+          "titulo": "Dia Livre",
+          "texto": "Dia LIvre para aproveitar mais de Barra Grande."
+        },
+        {
+          "dia": "Dia 6",
+          "titulo": "Retorno ao Rio",
+          "texto": "- Transfer Out Hotel - aeroporto Ilhéus\n- Transfer Out aeroporto RJ - Cabo Frio\n- Retorno a cidade de origem\n- Fim dos nossos serviços."
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras (traslado ao aeroporto) e Rio de Janeiro",
+      "titulo": "Santuário Ecológico Baiano",
+      "ocasioes": [
+        "praia",
+        "aereas"
+      ],
+      "preco_antigo": null,
+      "id": "penisula-marau",
+      "parcelas": 12,
+      "valor_parcela": 538
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Transporte Rodoviário",
+        "2 diárias na Vila Hibisco Pousada e Apart (café da manhã)",
+        "City Tour Guia Local",
+        "Visita a Fazenda Histórica",
+        "03 Refeições (almoço)",
+        "Shows e workshops",
+        "Assistência 24 hs de Nossa Equipe",
+        "Guia Credenciado Acompanhando o Grupo",
+        "Seguro Viagem"
+      ],
+      "regiao": "Rio",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais"
+      ],
+      "destino": "Vassouras -RJ",
+      "datas": "23 a 25/04/2027",
+      "descricao": "Vassouras é um dos destinos históricos mais importantes do interior do Rio de Janeiro. Localizada no coração do Vale do Café, a cidade preserva construções, casarões e tradições que remetem ao período em que a produção cafeeira desempenhou um papel fundamental na economia brasileira.\n\nDurante a viagem, os visitantes terão a oportunidade de conhecer uma fazenda histórica, vivenciando um pouco da atmosfera dos antigos casarões rurais e conhecendo mais sobre a história da produção de café na região. A visita proporciona contato com a arquitetura, os costumes e as tradições que marcaram uma época importante da história do Brasil.\n\nAlém da experiência histórica, o roteiro oferece uma programação cultural com shows e workshops, tornando a viagem ainda mais diversificada. São atividades que permitem aproveitar o destino de maneira descontraída, valorizando a cultura e as manifestações artísticas locais.\n\nA hospedagem com café da manhã e as três refeições incluídas proporcionam mais comodidade durante a estadia, permitindo aproveitar a programação sem preocupações adicionais com a alimentação.\n\nÉ uma viagem especialmente interessante para quem aprecia história, cultura e turismo rural, reunindo conhecimento, gastronomia e momentos de lazer em uma das regiões mais tradicionais do estado.",
+      "preco": 1387,
+      "duracao": "2 noites",
+      "imagem": "/images/uploads/v.jpg",
+      "novidade": false,
+      "resumo": "Uma viagem para conhecer a história do Vale do Café, região marcada pelas antigas fazendas cafeeiras e pela arquitetura histórica do interior fluminense. Uma experiência que combina cultura, gastronomia, turismo rural e entretenimento.",
+      "galeria": [
+        "/images/uploads/va.jpg",
+        "/images/uploads/vas.jpg",
+        "/images/uploads/vass.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída e chegada",
+          "texto": "- Em horário a combinar, saída dos locais de embarque rumo a Vassouras\n- Breve parada no Restaurante Lamego em Rio Bonito\n- Uma segunda parada para almoço (incluso no pacote)\n- check in em Vassouras"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Passeio principal",
+          "texto": "- Após café da manhã, visita a Fazenda\n- Almoço (incluso no pacote) \n- Retorno para Vassouras\n- Resto do dia Livre"
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Retorno",
+          "texto": "- Após café da manhã, resto da manhã livre\n- Check out\n- Almoço (incluso no pacote)\n- Retorno a cidade de origem"
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras",
+      "titulo": "Uma Viagem ao Vale do Café",
+      "ocasioes": [
+        "serra",
+        "rodoviarias"
+      ],
+      "preco_antigo": null,
+      "id": "vassouras",
+      "parcelas": 12,
+      "valor_parcela": 135
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Transporte rodoviário",
+        "Hospedagem Hotel Intercity (café da manhã)",
+        "Passeio na Feirinha do Alto",
+        "Visita guiada a vinícola Maturano com degustação de 02 rótulos",
+        "Almoço gastronomia italiana no sábado (Viva Itália)",
+        "Almoço buffet livre restaurante Paraíso da Serra com vista panorâmica",
+        "Assistência 24 hs de nossa equipe",
+        "Guia credenciado acompanhando o grupo.",
+        " Seguro Viagem"
+      ],
+      "regiao": "Rio",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais"
+      ],
+      "destino": "Teresópolis",
+      "datas": "22 a 23/05/2027",
+      "descricao": "Teresópolis é um dos destinos mais procurados da região serrana do Rio de Janeiro, conhecido por seu clima agradável, suas montanhas e sua atmosfera acolhedora. Cercada por paisagens naturais, a cidade oferece o cenário ideal para uma viagem que une gastronomia, lazer e experiências diferenciadas.\n\nUm dos principais destaques do roteiro é a visita à Vinícola Maturano, acompanhada de degustação. A experiência permite conhecer um pouco mais sobre o universo dos vinhos, apreciar diferentes características da bebida e aproveitar o ambiente de uma vinícola em meio à serra.\n\nA programação também inclui uma visita à tradicional Feirinha do Alto, um dos espaços mais conhecidos de Teresópolis. O local reúne diversas opções de artesanato, roupas, acessórios e produtos variados, sendo uma excelente oportunidade para passear e fazer compras.\n\nA gastronomia ganha um papel especial nessa excursão. O roteiro prevê um almoço na Cantina Italiana, proporcionando uma experiência com sabores tradicionais da culinária italiana, além de outro almoço com vista panorâmica da serra, onde a paisagem natural complementa o momento gastronômico.\n\nO diferencial dessa viagem está na combinação de experiências: degustar vinhos, conhecer uma feira tradicional, apreciar a culinária e contemplar as montanhas da região serrana.\n\nÉ uma opção perfeita para quem gosta de boa comida, vinhos, passeios tranquilos e destinos com belas paisagens.",
+      "preco": 1332,
+      "duracao": "1 noite",
+      "imagem": "/images/uploads/t.jpg",
+      "novidade": true,
+      "resumo": "Uma escapada pela serra fluminense para apreciar vinhos, gastronomia italiana, compras e belas paisagens montanhosas. Um roteiro que combina experiências gastronômicas e momentos de contemplação em Teresópolis.",
+      "galeria": [
+        "/images/uploads/uva.jpg",
+        "/images/uploads/t.jpg",
+        "/images/uploads/te.jpg",
+        "/images/uploads/ter.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída e Chegada",
+          "texto": "- Em horário a combinar, saída dos locais de embarque  rumo a Teresópolis\n- Uma breve parada no restaurante Lamego em Rio Bonito\n- Parada Paraíso da Serra\n- Parada para almoço gastronomia italiana (incluso no pacote)\n- Após almoço, tempo livre feirinha\n- Check in no hotel \n- Resto do dia livre para aproveitar Terê"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Passeio e Retorno",
+          "texto": "- Após café da manhã, saída para visita na vnícula Maturano\n- Após visita, parada para almoço no restaurante Paíso da Serra (incluso no pacote)\n- Retorno a cidade de origem"
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras",
+      "titulo": "Vinhos Sabores e Montanha",
+      "ocasioes": [
+        "serra",
+        "rodoviarias"
+      ],
+      "preco_antigo": null,
+      "id": "teresopolis",
+      "parcelas": 12,
+      "valor_parcela": 129
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Transporte rodoviário",
+        "Hospedagem Pousada de Santo Antônio e Pousada Jara (ambas com café da manhã)",
+        "City Tour Guia Local",
+        "Visita a Fazenda Histórica",
+        "03 Refeições (almoço)",
+        "Show Teatro Sonora",
+        "Shows na praça Matriz",
+        "Serenata ",
+        "Assistência 24 hs de Nossa Equipe;",
+        "Guia Credenciado Acompanhando o Grupo.",
+        "Seguro Viagem"
+      ],
+      "regiao": "Rio",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais"
+      ],
+      "destino": "Conservatória - RJ",
+      "datas": "03 a 05/09/2027",
+      "descricao": "Conservatória é um dos destinos mais tradicionais do turismo cultural do estado do Rio de Janeiro. Localizada no distrito de Valença, a cidade conquistou fama nacional por sua tradição musical, especialmente pelas serenatas e serestas que fazem parte de sua identidade.\n\nSuas ruas históricas preservam uma atmosfera bastante particular, onde a música está presente na cultura local. Caminhar pelo centro é uma oportunidade de conhecer construções antigas, descobrir histórias e compreender por que Conservatória ficou conhecida como a cidade das serestas.\n\nO grande destaque dessa excursão é a programação especial da Noite da Jovem Guarda, com apresentação do Teatro Sonora. A proposta é proporcionar uma verdadeira viagem no tempo, relembrando músicas e artistas que marcaram gerações e fizeram história na música brasileira.\n\nOutro momento importante é o walking tour acompanhado por um guia local. Durante o passeio, os visitantes poderão conhecer os principais pontos da cidade, suas tradições musicais e curiosidades que tornam o destino tão especial.\n\nO roteiro também inclui uma visita à Fazenda da Prosperidade, proporcionando contato com a história rural da região e com o patrimônio histórico do Vale do Café.\n\nA combinação entre música, história e cultura faz dessa excursão uma experiência diferenciada. É uma oportunidade de reviver boas lembranças, cantar grandes sucessos e conhecer uma cidade que mantém viva uma das tradições musicais mais bonitas do interior fluminense.",
+      "preco": 1456,
+      "duracao": "2 noites",
+      "imagem": "/images/uploads/c.jpg",
+      "novidade": false,
+      "resumo": "Uma viagem musical e cultural a Conservatória, conhecida como a cidade das serestas. Uma oportunidade de reviver os grandes sucessos da Jovem Guarda, conhecer fazendas históricas e aproveitar uma programação especial repleta de música e nostalgia.",
+      "galeria": [
+        "/images/uploads/cons.jpg",
+        "/images/uploads/c.jpg",
+        "/images/uploads/co.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída e chegada",
+          "texto": "- Em horário a combinar, saída dos locais de embarque  rumo a Conservatória\n- Uma breve parada no restaurante Lamego em Rio Bonito\n- Parada para almoço (incluso no pacote)\n- Chegada em Conservatória e check in\n- Pela noite, show no Teatro Sonora"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Passeio ",
+          "texto": "- Após café da manhã, visita a fazenda\n- Almoço (incluso no pacote)\n- Resto do dia livre para aproveitar a cidade"
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Retorno",
+          "texto": "- Após café da manhã, check out\n- Almoço (incluso no pacote)\n- Retorno  a cidade de origem"
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras",
+      "titulo": "Noite da Jovem Guarda",
+      "ocasioes": [
+        "rodoviarias"
+      ],
+      "preco_antigo": null,
+      "id": "conservatoria",
+      "parcelas": 12,
+      "valor_parcela": 141
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Transporte rodoviário",
+        "Hospedagem Hotel São Francisco com pensão completa",
+        "Sexta Bingo e Musica ao Vivo",
+        "Sábado Musica ao Vivo com Queijos e Vinhos Liberados",
+        "Assistência 24 hs de Nossa Equipe",
+        "Seguro Viagem"
+      ],
+      "regiao": "Rio",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais"
+      ],
+      "destino": "Raposo - RJ",
+      "datas": "24 a 26/09/2027",
+      "descricao": "Raposo, distrito de Itaperuna, no noroeste fluminense, é um destino tradicionalmente associado ao turismo de descanso e às águas minerais. Com uma atmosfera tranquila e acolhedora, é uma opção interessante para quem deseja sair da rotina e aproveitar alguns dias de lazer.\n\nUm dos grandes diferenciais dessa excursão é a hospedagem em regime de pensão completa, oferecendo maior comodidade durante toda a estadia. Dessa maneira, os visitantes podem aproveitar a programação e os momentos de descanso sem precisar se preocupar com as principais refeições.\n\nA diversão também está garantida com uma programação que inclui bingo e música ao vivo com forró, criando um ambiente descontraído e animado para todos os participantes.\n\nOutro destaque é a experiência gastronômica com queijos e vinhos, proporcionando momentos de confraternização e apreciação de sabores. No sábado, a programação fica ainda mais descontraída com chopp na piscina, ideal para aproveitar o ambiente de lazer da hospedagem.\n\nPara completar a experiência, o roteiro inclui uma visita à feirinha de compras, permitindo conhecer produtos variados, passear e aproveitar um momento dedicado às compras.\n\nÉ uma viagem pensada especialmente para quem valoriza o descanso, a boa comida e a diversão em grupo. Mais do que conhecer um destino, a proposta é aproveitar dias agradáveis, com música, piscina, gastronomia e muita descontração.",
+      "preco": 1496,
+      "duracao": "2 noites",
+      "imagem": "/images/uploads/r.jpg",
+      "novidade": false,
+      "resumo": "Uma viagem para descansar, aproveitar boa gastronomia e curtir momentos de descontração no interior fluminense. Com hospedagem em pensão completa, música ao vivo, forró, bingo e lazer na piscina, o roteiro é ideal para quem gosta de diversão e confraternização.",
+      "galeria": [
+        "/images/uploads/r.jpg",
+        "/images/uploads/ra.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída e chegada",
+          "texto": "- Em horário a combinar, saída dos locais de embarque  rumo a Raposo\n- Uma breve parada no Graal de Campos\n- Chegada em Raposo\n- Almoço (incluso no pacote)\n- Check in\n- Jantar com música ao vivo (incluso no pacote)\n"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Dia Livre",
+          "texto": "Dia livre para conhecer a cidade e realizar compras "
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Retorno",
+          "texto": "- Após café da manhã, início check out\n- Almoço (incluso no pacote)\n- Retorno para a cidade de origem"
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras",
+      "titulo": "Raposo",
+      "ocasioes": [
+        "rodoviarias"
+      ],
+      "preco_antigo": null,
+      "id": "raposo",
+      "parcelas": 12,
+      "valor_parcela": 146
+    },
+    {
+      "destaque": true,
+      "inclui": [
+        "Transporte Rodoviário",
+        "Hospedagem pensão completa Hotel Terra do Sol",
+        "Todas as refeições no Hotel",
+        "Almoço de Sexta em Nova Friburgo",
+        "Sexta Baile com Musica ao Vivo",
+        "Sábado Musica ao Vivo / Festa Cassino do Chacrinha",
+        "Assistência 24 hs de Nossa Equipe",
+        " Guia Credenciado Acompanhando o Grupo",
+        "Seguro Viagem"
+      ],
+      "regiao": "Rio",
+      "nao_inclui": [
+        "Refeições não mencionadas",
+        "Passeios opcionais",
+        "Despesas pessoais"
+      ],
+      "destino": "Hotel Terra do Sol -Bom Jardim",
+      "datas": "10 a 12/12/2027",
+      "descricao": "Bom Jardim é um município da região serrana do Rio de Janeiro, conhecido por suas paisagens naturais, clima de interior e ambiente acolhedor. É um destino interessante para quem deseja aproveitar alguns dias de descanso e entretenimento em meio à tranquilidade da serra.\n\nA hospedagem será no Hotel Terra do Sol, com regime de pensão completa, proporcionando conforto e comodidade durante toda a viagem. Com as refeições incluídas, os visitantes poderão aproveitar melhor a programação e os momentos de lazer.\n\nO grande diferencial desse roteiro é a programação temática inspirada no famoso Cassino do Chacrinha, um dos programas mais marcantes da história da televisão brasileira. A proposta é resgatar o espírito alegre e irreverente do apresentador, com uma noite especial de música e entretenimento, relembrando uma época de grandes atrações televisivas e sucessos populares.\n\nA programação também inclui música ao vivo, garantindo momentos de diversão e confraternização entre os participantes.\n\nOutro destaque é o almoço especial de sexta-feira, que complementa a experiência gastronômica da viagem. Para finalizar, o roteiro prevê uma parada em Nova Friburgo para compras, permitindo conhecer um pouco do comércio da cidade, conhecida regionalmente pela produção de moda íntima, roupas e artigos têxteis.\n\nA combinação entre hospedagem completa, entretenimento temático e passeio de compras faz dessa excursão uma ótima oportunidade para encerrar o ano com diversão e boas experiências.\n\nÉ uma viagem especialmente interessante para quem gosta de música, nostalgia, gastronomia e momentos de descontração em grupo.",
+      "preco": 1510,
+      "duracao": "2 noites",
+      "imagem": "/images/uploads/b.jpg",
+      "novidade": false,
+      "resumo": "Uma viagem especial para aproveitar a tranquilidade da serra fluminense, com hospedagem em pensão completa, música ao vivo e uma noite temática inspirada no inesquecível Cassino do Chacrinha. Uma combinação de nostalgia, diversão, gastronomia e compras em Nova Friburgo.",
+      "galeria": [
+        "/images/uploads/b.jpg",
+        "/images/uploads/bo.jpg",
+        "/images/uploads/bom.jpg"
+      ],
+      "roteiro": [
+        {
+          "dia": "Dia 1",
+          "titulo": "Saída e chegada",
+          "texto": "- Em horário a combinar, saída dos locais de embarque  rumo a Raposo\n- Uma breve parada no restaurante Lamego em Rio Bonito\n- Parada para almoço em Nova Friburgo (incluso no pacote)\n- Check in no hotel Terra do Sol\n- Tarde livre\n- Jantar com música ao vivo (incluso no pacote)"
+        },
+        {
+          "dia": "Dia 2",
+          "titulo": "Dia Livre",
+          "texto": "- Um dia para aproveitar todas as atividades que o hotel oferece (refeições inclusas)\n-  A noite Baile Cassino do Chacrinha"
+        },
+        {
+          "dia": "Dia 3",
+          "titulo": "Retorno",
+          "texto": "- Após café da manhã, resto da manhã livre\n- Início Check out\n- Almoço no hotel (incluso no pacote)\n- Retorno a cidade de origem"
+        }
+      ],
+      "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras",
+      "titulo": "Nos Embalos do Cassino do Chacrinha",
+      "ocasioes": [
+        "serra",
+        "rodoviarias",
+        "resorts"
+      ],
+      "preco_antigo": null,
+      "id": "bom-jardim",
+      "parcelas": 12,
+      "valor_parcela": 147
+    }
+  ]
+}

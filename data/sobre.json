@@ -1,0 +1,58 @@
+{
+  "titulo": "Sobre nós",
+  "subtitulo": "Gente que ama viajar, cuidando da sua viagem",
+  "imagem": "/images/uploads/grupo.jpeg",
+  "texto": "A **E Lá Vamos Nós Viagens** nasceu em Cabo Frio da paixão por conhecer o Brasil e da vontade de levar mais pessoas a viver essa experiência com segurança e tranquilidade.\n\nOrganizamos excursões em grupo focados no turismo 50+ para os destinos mais encantadores do Brasil, cuidando de cada detalhe: transporte, hospedagem, passeios e seguro viagem. Nosso time acompanha você do primeiro contato até a volta para casa.\n\n",
+  "numeros": [
+    {
+      "valor": "+15",
+      "legenda": "anos de estrada"
+    },
+    {
+      "valor": "+5.000",
+      "legenda": "viajantes felizes"
+    },
+    {
+      "valor": "+80",
+      "legenda": "destinos visitados"
+    },
+    {
+      "valor": "100%",
+      "legenda": "das excursões com seguro"
+    }
+  ],
+  "dono": {
+    "chamada": "Prazer, sou eu quem cuido da sua viagem",
+    "nome": "Alexsandre França",
+    "cargo": "Fundador e guia de turismo",
+    "foto": "/images/uploads/dono.jpeg",
+    "texto": "Apaixonado por estrada e por gente, fundei a E Lá Vamos Nós Viagens para que mais pessoas pudessem conhecer o Brasil com conforto e segurança. Me especializei em turismo 50+ e acompanho pessoalmente todas as nossas excursões, conhecendo de perto cada destino que oferecemos.\n\n",
+    "credenciais": [
+      {
+        "titulo": "Guia de turismo credenciado",
+        "detalhe": "Habilitado para guiar grupos e excursões"
+      },
+      {
+        "titulo": "Credenciado para montar roteiros",
+        "detalhe": "Elaboração de roteiros turísticos personalizados"
+      }
+    ]
+  },
+  "valores": [
+    {
+      "icone": "bi-shield-check",
+      "titulo": "Segurança",
+      "texto": "Seguro viagem em todas as excursões e parceiros de confiança."
+    },
+    {
+      "icone": "bi-emoji-smile",
+      "titulo": "Atendimento próximo",
+      "texto": "Você fala com gente de verdade, antes, durante e depois da viagem."
+    },
+    {
+      "icone": "bi-geo-alt",
+      "titulo": "Experiência",
+      "texto": "Roteiros testados por quem já esteve lá."
+    }
+  ]
+}

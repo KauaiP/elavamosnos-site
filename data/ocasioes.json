@@ -1,0 +1,34 @@
+{
+  "ocasioes": [
+    {
+      "slug": "praia",
+      "nome": "Praia",
+      "icone": "bi-sun",
+      "descricao": "Sol, mar e areia branca nos litorais mais bonitos do Brasil."
+    },
+    {
+      "slug": "serra",
+      "nome": "Serra",
+      "icone": "bi-tree",
+      "descricao": "Clima de montanha, friozinho, boa gastronomia e paisagens encantadoras."
+    },
+    {
+      "slug": "resorts",
+      "nome": "Resorts/Hotéis",
+      "icone": "bi-building",
+      "descricao": "Hospedagens completas para descansar com conforto, lazer e boa comida."
+    },
+    {
+      "slug": "rodoviarias",
+      "nome": "Excursões Rodoviárias",
+      "icone": "bi-bus-front",
+      "descricao": "Saídas de ônibus de Cabo Frio, com guia acompanhante e tudo planejado."
+    },
+    {
+      "slug": "aereas",
+      "nome": "Excursões Aéreas",
+      "icone": "bi-airplane",
+      "descricao": "Pacotes com passagem aérea para ir mais longe em menos tempo."
+    }
+  ]
+}

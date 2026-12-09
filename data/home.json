@@ -1,0 +1,76 @@
+{
+  "experiencias": [
+    {
+      "titulo": "Conheça o Nordeste",
+      "texto": "Praias paradisíacas de tirarem o fôlego, os melhores passeios com as melhores vistas, costas de corais, muita comida boa e um grupo que se mantém animado durante toda a viagem. Conosco você coleciona momentos que se manterão por toda a sua vida.",
+      "imagem": "/images/uploads/nat.jpg",
+      "link": "destinos.html?regiao=Nordeste"
+    },
+    {
+      "titulo": "Desbravando o Rio",
+      "texto": "Todos os anos passeios diferenciados e inovadores para conhecer os lugares mais encantadores do estado do Rio de Janeiro. Desde serra até praias, venha conhecer mais das belezas do Rio conosco!",
+      "imagem": "/images/uploads/vas.jpg",
+      "link": "destinos.html?regiao=Rio"
+    },
+    {
+      "titulo": "Novidade todos os anos",
+      "texto": "Aqui na E Lá Vamos Nós prezamos pela diversificação dos nossos roteiros! Destinos novos e roteiros inovadores estão no nosso DNA. Se você está cansado de receber as memas excursões de sempre, é com a gente que você deve colar!",
+      "imagem": "/images/uploads/jo.jpg",
+      "link": "novidades.html"
+    }
+  ],
+  "destaques_kicker": "Inspirações",
+  "faixa_titulo": "Todas as nossas excursões incluem seguro viagem",
+  "depoimentos_kicker": "Quem viajou, recomenda",
+  "banners": [
+    {
+      "titulo": "Lençóis Cearenses",
+      "subtitulo": "Conheça o Ceará de uma maneira exclusiva e encantadora",
+      "imagem": "/images/uploads/capa.jpg",
+      "botao_texto": "Explore",
+      "link": "pacote.html?id=lencois-cearenses"
+    },
+    {
+      "titulo": "Teresópolis",
+      "subtitulo": "Vinho, sabores e montanha",
+      "imagem": "/images/uploads/uva.jpg",
+      "botao_texto": "Inspire-se",
+      "link": "pacote.html?id=teresopolis"
+    },
+    {
+      "titulo": "João Pessoa",
+      "subtitulo": "Entre o verde e o mar. Conheça João Pessoa e encante-se com as belezas do Nordeste",
+      "imagem": "/images/uploads/jp.jpg",
+      "botao_texto": "Surpreenda-se",
+      "link": "pacote.html?id=entre-o-verde-e-o-mar"
+    },
+    {
+      "titulo": "Vassouras",
+      "subtitulo": "Uma viagem ao vale do café",
+      "imagem": "/images/uploads/v.jpg",
+      "botao_texto": "Saiba Mais",
+      "link": "pacote.html?id=vassouras"
+    }
+  ],
+  "destaques_titulo": "Roteiros em destaque",
+  "depoimentos": [
+    {
+      "texto": "Alex é acima da média. Viajei com outras empresas e posso garantir que possui a capacidade de resolver problemas quando surgem (e sempre vão surgir), nesse momento é que conhecemos o que é competência. Falar sobre o Alex é ter certeza que carinho e atenção são qualidades que não se discutem. Sou fã da E Lá Vamos Nós Viagens!",
+      "nome": "Renato Trindade"
+    },
+    {
+      "texto": "Bom gente, quero agradecer ao Alex por tanto carinho que eu tenho visto com todos. Eu estou encantada com tanta dedicação. Obrigada meu amigo.",
+      "nome": "Eliane Siqueira"
+    },
+    {
+      "texto": "Alex, aqui vai o agradecimento meu e do meu esposo pela atenção e carinho no tratamento de todos. É a minha primeira viagem contigo e muito satisfeita pelo profissionalismo. Deus te abençoe com saúde e muito sucesso no seu empreendimento.",
+      "nome": "Marly Santos"
+    }
+  ],
+  "faixa_botao": "Conheça nosso serviço",
+  "depoimentos_titulo": "O que dizem nossos clientes",
+  "experiencias_titulo": "Experiências Inesquecíveis",
+  "faixa_texto": "Viaje tranquilo: assistência médica, bagagem e suporte 24h para você aproveitar sem preocupação.",
+  "ocasioes_texto": "Nos destinos mais incríveis, uma viagem pensada para cada momento da sua vida",
+  "ocasioes_titulo": "Diferentes Ocasiões"
+}

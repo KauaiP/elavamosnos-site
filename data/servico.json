@@ -1,0 +1,75 @@
+{
+  "titulo": "Nosso Serviço",
+  "subtitulo": "Muito mais do que uma passagem: cuidamos de tudo para você só aproveitar",
+  "imagem": "/images/uploads/barco.jpg",
+  "seguro_titulo": "Seguro viagem incluso em todas as excursões",
+  "seguro_texto": "Todos os nossos passageiros viajam protegidos. O seguro viagem já está incluído no valor das excursões e cobre imprevistos do início ao fim da viagem.\n\n",
+  "coberturas": [
+    {
+      "titulo": "Despesas médicas e hospitalares",
+      "valor": "Até R$ 30.000"
+    },
+    {
+      "titulo": "Despesas odontológicas",
+      "valor": "Até R$ 500"
+    },
+    {
+      "titulo": "Extravio de bagagem",
+      "valor": "Até R$ 1.500"
+    },
+    {
+      "titulo": "Morte acidental / invalidez",
+      "valor": "Até R$ 10.000"
+    },
+    {
+      "titulo": "Assistência 24 horas",
+      "valor": "Incluída"
+    }
+  ],
+  "beneficios": [
+    {
+      "icone": "bi-person-badge",
+      "titulo": "Guia acompanhante",
+      "texto": "Um profissional da nossa equipe viaja com o grupo do início ao fim."
+    },
+    {
+      "icone": "bi-bus-front",
+      "titulo": "Saída de Cabo Frio",
+      "texto": "Embarque perto de casa, sem precisar se deslocar até a capital."
+    },
+    {
+      "icone": "bi-credit-card",
+      "titulo": "Parcelamento facilitado",
+      "texto": "Pague em até 12x no cartão ou no carnê até a data da viagem."
+    },
+    {
+      "icone": "bi-whatsapp",
+      "titulo": "Suporte no WhatsApp",
+      "texto": "Atendimento rápido antes, durante e depois da viagem."
+    },
+    {
+      "icone": "bi-building-check",
+      "titulo": "Hotéis selecionados",
+      "texto": "Hospedagens visitadas e aprovadas pela nossa equipe."
+    },
+    {
+      "icone": "bi-file-earmark-text",
+      "titulo": "Ajuda com documentos",
+      "texto": "Orientação sobre os documentos de embarque, inclusive autorização de viagem para menores."
+    }
+  ],
+  "faq": [
+    {
+      "pergunta": "Como faço para reservar?",
+      "resposta": "Basta chamar a gente no WhatsApp ou preencher o formulário de contato. Enviamos o contrato e as formas de pagamento."
+    },
+    {
+      "pergunta": "Posso parcelar?",
+      "resposta": "Sim! Aceitamos cartão de crédito em até 12x, Pix e carnê (consulte condições)."
+    },
+    {
+      "pergunta": "O que acontece se eu precisar cancelar?",
+      "resposta": "As regras de cancelamento estão no contrato de cada viagem. Fale com nossa equipe para entender as opções."
+    }
+  ]
+}
