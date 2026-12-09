@@ -3,7 +3,8 @@
 # Acesse: https://www.elavamosnosviagens.com.br/admin/
 # =========================================================
 backend:
-  name: git-gateway
+  name: github
+  repo: SEU-USUARIO/elavamosnos-site
   branch: main
 
 # Para testar no computador: rode "npx decap-server" na pasta do site

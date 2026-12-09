@@ -24,10 +24,5 @@
   <script src="assets/vendor/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/marked.min.js"></script>
   <script src="assets/js/main.js"></script>
-  <!-- Necessário para o login do painel /admin -->
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <script>
-    if (window.netlifyIdentity) netlifyIdentity.on("init", (u) => { if (!u) netlifyIdentity.on("login", () => { location.href = "/admin/"; }); });
-  </script>
 </body>
 </html>
