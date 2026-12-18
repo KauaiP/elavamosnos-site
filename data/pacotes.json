@@ -3,31 +3,31 @@
     {
       "destaque": true,
       "inclui": [
-        "Passagens aéreas",
-        "Traslados aeroporto–hotel–aeroporto",
-        "Transfers Fortaleza-Icaraizinho-Fortaleza",
+        "Passagem aérea ida e volta",
+        "Transfers aeroporto–hotel–aeroporto",
+        "Traslados Fortaleza-Icaraizinho-Fortaleza",
         "02 diárias em Icaraizinho - Pousada Icaraizinho Praia (Café da manhã)",
         "01 pernoite+ 03 Diárias em Fortaleza- Praiano Hotel (Café da manhã)",
-        "Circuitos Moitas e Caetano em Icaraizinho",
+        "Passeios inclusos: Passeios em Icaraizinho: Moitas e Caetanos Passeio de buggy em Fortaleza: Morro Branco",
         "Seguro viagem",
         "Assistência 24h da nossa equipe ",
-        "Guia credenciado acompanhando o grupo"
+        "Guia de Turismo acompanhando o grupo"
       ],
       "regiao": "Nordeste",
       "nao_inclui": [
-        "Passeios em Fortaleza",
+        "Passeios em Fortaleza não mencionados",
         "Refeições e bebidas",
-        "Despacho de bagagens",
+        "Despacho de bagagens acima do especificado",
         "Taxas Turismo"
       ],
       "destino": "Fortaleza e Icaraizinho de Amontada",
       "datas": "18 a 25/08/2027",
-      "descricao": "O Ceará é conhecido por seu litoral de paisagens exuberantes, praias de águas mornas, dunas e vilarejos de pescadores. Neste roteiro, os visitantes terão a oportunidade de conhecer diferentes cenários do estado, combinando passeios de aventura, descanso e contato com a natureza.\n\nA viagem começa com hospedagem em Fortaleza, uma das principais capitais turísticas do Nordeste. Durante a estadia, está previsto um passeio de buggy até Morro Branco, no município de Beberibe, região famosa por suas falésias multicoloridas e pelo impressionante Labirinto das Falésias. É um cenário bastante característico do litoral cearense, com formações naturais esculpidas pela ação do vento e da chuva.\n\nEm seguida, o roteiro segue para Icaraizinho de Amontada, um dos destinos mais encantadores do litoral oeste do Ceará. A região é conhecida por suas praias preservadas, coqueirais, dunas e atmosfera tranquila, ideal para quem deseja aproveitar a natureza longe dos grandes centros turísticos.\n\nDurante a estadia, estão previstos passeios pelas praias de Icaraizinho, Moitas e Caetanos. Cada local apresenta características próprias: Moitas encanta pelo encontro do Rio Aracatiaçu com o mar e seus manguezais, enquanto Caetanos oferece praias mais tranquilas, dunas e paisagens naturais.\n\nOs passeios de buggy permitem explorar a região de maneira mais completa, passando por cenários que misturam praias, dunas e paisagens naturais.\n\nO grande diferencial dessa viagem é justamente a diversidade de experiências: conhecer uma capital nordestina, explorar falésias coloridas e depois desfrutar da tranquilidade de um dos trechos mais bonitos e preservados do litoral cearense.",
+      "descricao": "Imagine viver o melhor do Ceará em uma única viagem, onde a energia de uma capital vibrante encontra o silêncio revigorante das praias mais preservadas do litoral. Este roteiro foi pensado para emocionar e transformar dias de descanso em memórias inesquecíveis, unindo aventura, paisagens de tirar o fôlego e contato genuíno com a natureza.\n\nO que torna essa experiência única\n\n• Fortaleza e as falésias de Morro Branco: A jornada inclui hospedagem em Fortaleza, uma das principais capitais turísticas do Nordeste. De lá, um passeio de buggy leva você até Morro Branco, em Beberibe, para caminhar pelo impressionante Labirinto das Falésias — formações multicoloridas esculpidas pelo vento e pela chuva que criam um cenário icônico.\n\n• Refúgio em Icaraizinho de Amontada: Seguindo para o litoral oeste, você encontra coqueirais, dunas e praias intocadas com a paz de um vilarejo acolhedor, longe da correria dos grandes centros.\n\n• Praias, rios, manguezais e lençóis: Os passeios revelam contrastes marcantes entre Icaraizinho de Amontada, Moitas — onde o Rio Aracatiaçu encontra o mar em meio aos manguezais — e Caetanos, com suas dunas, tranquilidade, natureza preservada .\n\n• Aventura de buggy: Sinta a brisa e a liberdade de explorar praias, dunas e cenários naturais com praticidade e emoção.\n\nPor que garantir a sua vaga agora?\n\nPoucos roteiros entregam tanta diversidade no mesmo trajeto: a vitalidade de uma capital nordestina, o impacto visual das falésias coloridas e a serenidade de um litoral quase secreto. É o convite perfeito para desacelerar, se encantar e viver o Ceará de verdade.",
       "preco": 5398,
-      "duracao": "6 noites",
+      "duracao": "8 dias e 7 noites",
       "imagem": "/images/uploads/capa.jpg",
       "novidade": true,
-      "resumo": "Uma viagem para descobrir algumas das paisagens mais bonitas do litoral cearense, combinando a movimentação de Fortaleza com a tranquilidade paradisíaca de Icaraizinho de Amontada, suas dunas, praias e lagoas naturais.",
+      "resumo": "Tem novidade no roteiro! Você sabia que existem os Lençóis do Ceará? Por isso, reunimos a bela capital, Fortaleza, com os lindos Lençóis Cearenses, em Icaraizinho de Amontada: dunas, praias, lagoas naturais e estadias confortáveis. Uma experiência incrível e segura, para você que viaja solo e para você que gosta de viajar com amigos e familiares.",
       "galeria": [
         "/images/uploads/icara.jpg",
         "/images/uploads/i.jpg",
@@ -37,43 +37,43 @@
       "roteiro": [
         {
           "dia": "Dia 1",
-          "titulo": "Saída para o Rio",
-          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+          "titulo": "Cabo Frio / Rio",
+          "texto": "18/08/2027 - Quarta feira\n15:00- Saída de Cabo Frio\n18:00- Parada jantar \n20:00- Horário previsto de chegada Ibis SDU ou similares\nCheck in \nDescanso\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 2",
-          "titulo": "Saída do Rio para Fortaleza",
-          "texto": "- Transfer do hotel Ibis até o aeroporto\n- Saída do Rio\n- Chegada em Fortaleza\n- Check in Praiano Hotel\n- Resto do dia livre"
+          "titulo": "Rio / Fortaleza",
+          "texto": "19/08/2027 - Quinta feira\n04:00 ás 09:00 café da manhã\n09:15- traslado para o aeroporto internacional do Galeão\n10:50- início check in\n12:50- horário previsto decolagem\n16:00- horario previsto pouso em Fortaleza\n16:30- transfer in aeroporto internacional Fortaleza - Hotel Praiano ou similares \n17:10-inicio check in \nLivre\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 3",
-          "titulo": "Traslado para Icaraizinho",
-          "texto": "Após café da manha, Inicio de Transfers e Traslados em van de 20 lugares categoria turismo (privativo). Uma viagem de aproximadamente 04:30 com paradas até Icaraizinho.\nCheck in na nossa hospedagem com o resto do dia livre.\nPela noite aproveite a bucólica e charmosa cidade de Icaraizinho com restaurantes e música ao vivo."
+          "titulo": "Fortaleza / Icaraizinho",
+          "texto": "20/08/2027 - Sexta feira\n06:00- inicio café da manhã\n09:00- inicio check out \n13:30- horário previsto de chegada em Icaraizinho\nAlmoço\n15:00- Inicio Check in\nLivre\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 4",
-          "titulo": "Passeio",
-          "texto": "Após café da manhã, passeio no circuito Caetano e Moitas.\nRetorno.\nPela noite aproveite a bucólica e charmosa cidade de Icaraizinho com restaurantes e música ao vivo."
+          "titulo": "Icaraizinho de Amontada",
+          "texto": "21/08/2027 - Sábado\n07:30- inicio café da manhã\n09:00- passeio de Buggy Circuito Caetanos (trajeto até Caetanos e os Lençóis Cearenses feito pela faixa de areia da praia) \n13:00- retorno\n15:00 - passeio de buggy para o Circuito Moitas (praias e dunas saindo de Icaraizinho com um passeio de barco pelo Rio Aracatiaçu).\n18:00- Horário previsto de retorno\nLivre\n\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 5",
-          "titulo": "Retorno Para Fortaleza",
-          "texto": "Após café da manhã, saíde de retorno para Fortaleza.\nCheck in no hotel e resto do dia Livre."
+          "titulo": "Icaraizinho /  Fortaleza",
+          "texto": "22/08/2027 - Domingo\n07:30- inicio café da manhã\nmanhã livre\n11:00- inicio check in \n12:00-almoço\n13:00- traslado para Fortaleza\n17:00 - horário previsto de chegada\nCheck in \nLivre\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 6",
-          "titulo": "Livre",
-          "texto": "Aproveite para realizar passeios pelas prais de Fortaleza."
+          "titulo": "Fortaleza",
+          "texto": "23/08/2027 - Segunda\n07:00- inicio café da manhã\n08:00- passeio a Morro Branco  \n17:30 - horário previsto de retorno\nLivre\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 7",
-          "titulo": "Livre",
-          "texto": "Aproveite para realizar passeios pelas prais de Fortaleza."
+          "titulo": "Fortaleza",
+          "texto": "24/08/2027 - Terça\nDia livre\nAproveite para realizar passeios pelas praias de Fortaleza.\n"
         },
         {
           "dia": "Dia 8",
-          "titulo": "Retorno Para Casa",
-          "texto": "Após café da manhã, transfer Out Hotel - aeroporto Fortaleza; transfer Out aeroporto RJ - Cabo Frio.\nRetorno à cidade de origem.\nFim dos nossos serviços."
+          "titulo": "Fortaleza / Rio",
+          "texto": "25/08/2027- Quarta\nCafé da manhã\n08:00- inicio check out e transfer aeroporto Fortaleza\n11:25- horário previsto decolagem\n14:45- horário previsto pouso\n15:30- traslado Cabo Frio\n18:00- parada lanche ou jantar\n21:30- horário previsto de chegada em Cabo Frio\n"
         }
       ],
       "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras (traslado ao aeroporto) e Rio de Janeiro",
@@ -90,30 +90,31 @@
     {
       "destaque": true,
       "inclui": [
-        "Passagens aéreas",
-        "Traslados aeroporto–hotel–aeroporto",
-        "Transfers Natal-Galinhos-Natal",
-        "03 Diárias em Natal - Hotel Laguna Ponta Negra (Café da manhã)",
-        "03 Diárias em Galinhos - Amagali Pousada (Café da manhã)",
+        "Passagem aérea ida e volta",
+        "Transfers aeroporto–hotel–aeroporto",
+        "Traslados Natal-Galinhos-Natal",
+        "01 pernoite + 03 Diárias em Natal - Hotel Laguna Ponta Negra (Café da manhã)",
+        "02 Diárias em Galinhos - Amagali Pousada (Café da manhã)",
         "Passeio de buggy pelas praias de Galinhos",
         "Passeio de barco com almoço em Galinhos",
-        "Passeio de Charrete para ver o Pôr do Sol em Galinhos",
-        "Seguro viagem",
+        "Passeio litoral sul em Natal",
+        "City tour histórico com passeio no rio Potengi em Natal",
         "Assistência 24h de nossa equipe",
+        "Seguro viagem",
         "Guia credenciado acompanhando o grupo"
       ],
       "regiao": "Nordeste",
       "nao_inclui": [
         "Refeições não mencionadas",
         "Passeios opcionais",
-        "Despesas pessoais",
+        "Taxa turismo",
         "Despacho de bagagens"
       ],
       "destino": "Natal e Galinhos",
       "datas": "13 a 20/09/2027",
-      "descricao": "O Rio Grande do Norte guarda alguns dos cenários mais interessantes do litoral brasileiro. Neste roteiro, a proposta é explorar tanto os atrativos de sua capital, Natal, quanto a beleza natural de Galinhos, um destino especial para quem aprecia praias preservadas e experiências em contato com a natureza.\n\nA primeira parte da viagem acontece em Natal, cidade conhecida por suas praias, dunas e paisagens litorâneas. O roteiro inclui um city tour, permitindo conhecer os principais pontos turísticos e aspectos culturais da capital potiguar.\n\nTambém está previsto um passeio pelo litoral sul, proporcionando contato com algumas das belas praias da região.\n\nDepois, a viagem segue para Galinhos, um pequeno paraíso localizado no litoral norte do estado. O destino se destaca por sua paisagem singular, com dunas, salinas, manguezais e praias de águas tranquilas.\n\nUm dos grandes destaques é o passeio de barco pela região, que permite contemplar os manguezais, as paisagens das salinas e o encontro entre o rio e o mar. É uma experiência especialmente interessante para observar a natureza e conhecer um lado menos conhecido do litoral nordestino.\n\nO pacote também inclui passeio de buggy em Galinhos, uma oportunidade de explorar as dunas e conhecer diferentes pontos da região de maneira divertida e aventureira.\n\nPara completar a experiência, haverá um passeio de barco com pôr do sol no Rio Potengi, em Natal. O cenário do sol se despedindo sobre as águas proporciona um encerramento especial para a programação.\n\nO diferencial dessa viagem está na combinação entre os atrativos urbanos de Natal e o ambiente rústico e preservado de Galinhos, oferecendo experiências bastante diferentes dentro de um mesmo roteiro.",
-      "preco": 5526,
-      "duracao": "6 noites",
+      "descricao": "Natal & Galinhos: O encontro perfeito entre a energia vibrante da capital e um paraíso intocado!\n\nO Rio Grande do Norte guarda alguns dos cenários mais deslumbrantes do Brasil — e neste roteiro exclusivo, você vai viver o melhor dos dois mundos: a infraestrutura e as belezas icônicas de Natal unidas à paz e à natureza selvagem de Galinhos, uma península mágica onde o tempo parece passar mais devagar.\n\nSua jornada começa na encantadora Natal, a \"Cidade do Sol\". Você vai mergulhar na cultura e na história potiguar com um city tour pelos principais cartões-postais e sentir a brisa do mar em um passeio inesquecível pelo Litoral Sul, repleto de praias paradisíacas e falésias de tirar o fôlego.\n\nEm seguida, preparamos uma experiência para desconectar do mundo e renovar as energias: Galinhos, um verdadeiro refúgio escondido no litoral norte. Com acesso exclusivo e clima rústico acolhedor, você vai se apaixonar por um cenário único de dunas douradas, salinas que parecem montanhas de neve, manguezais preservados e praias de águas calmas e cristalinas.\n\nPrepare-se para esses momentos que vão ficar para sempre na memória:\n\n• Passeio de barco em Galinhos: Navegue por águas tranquilas, contemple a imensidão das salinas e testemunhe o espetáculo do encontro entre o rio e o mar em um lado autêntico e pouco explorado do Nordeste.\n\n• Aventura de buggy nas dunas: Sinta a emoção e a liberdade de cruzar as dunas de Galinhos com vento no rosto, descobrindo ângulos secretos e paisagens de cinema.\n\n• Pôr do sol mágico no Rio Potengi: Para fechar sua viagem com chave de ouro, um passeio de barco em Natal onde o sol se despede pintando o céu e as águas de dourado — o cenário perfeito para brindar a vida.\n\nMais do que uma simples viagem, este é o equilíbrio ideal entre aventura, descanso e descoberta.\n\nVagas limitadas para essa experiência única! Garanta o seu lugar nesse paraíso potiguar.",
+      "preco": 5560,
+      "duracao": "8 dias e 7 noites",
       "imagem": "/images/uploads/q.jpg",
       "novidade": true,
       "resumo": "Uma viagem para descobrir as belezas do Rio Grande do Norte, unindo a estrutura turística de Natal à tranquilidade de Galinhos, um vilarejo cercado por praias, dunas, manguezais e paisagens praticamente intocadas.",
@@ -125,43 +126,43 @@
       "roteiro": [
         {
           "dia": "Dia 1",
-          "titulo": "Saída para o Rio",
-          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+          "titulo": "Cabo Frio / Rio",
+          "texto": "13/09/2027 – Segunda feira \n15:00- Saída de Cabo Frio\n18:00- Parada jantar \n20:00- Horário previsto de chegada Ibis SDU ou similares \nCheck in \nDescanso\n\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 2",
-          "titulo": "Saída do Rio para Natal",
-          "texto": "- Transfer do hotel Ibis para o aeroporto\n- Saída do Rio\n- Chegada em Natal\n- Check in Natal Dunnas Hotel\n- Resto do dia Livre."
+          "titulo": "Rio / Natal",
+          "texto": "14/09/2027 - Terça feira\n04:00 ás 09:00 café da manhã\n09:30- traslado para o aeroporto internacional do Galeão\n11:00- início check in\n13:00- horário previsto decolagem\n16:05- horario previsto pouso em Natal\n16:30- transfer in aeroporto internacional Natal  - Hotel Praia Mar Express ou similares\n17:10- início check in \nLivre\n\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 3",
-          "titulo": "Livre",
-          "texto": "Após café da manha, aproveite o dia Livre para realizar um passeio em Ponta Negra- Natal."
+          "titulo": "Natal /  Galinhos",
+          "texto": "15/09/2027 – Quarta feira \n06:00- inicio café da manhã\n09:00- inicio check out \n13:30- horário previsto de chegada em Galinhos\nAlmoço\n15:00- Inicio Check in\nLivre\n\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 4",
-          "titulo": "Saída Para Galinhos com Passeio",
-          "texto": "Após café da manha, traslado até Galinhos\n- Check in Pousada Amagali\n- Em horário a combinar Passeio de Charrete para ver o pôr do sol.\n- Resto do dia Livre."
+          "titulo": "Galinhos ",
+          "texto": "16/09/2027 - Quinta\n07:30- inicio café da manhã\n09:00- passeio de barco com almoço incluso\n13:00- retorno\n15:00 - passeio de buggy pelo litoral de Galinhos.\n18:00- Horário previsto de retorno\nLivre\n\nJantar e bebidas não inclusas\n\n"
         },
         {
           "dia": "Dia 5",
-          "titulo": "Passeio",
-          "texto": "Após café da manhã, passeio de Barco em Galinhos com almoço incluso\n- Resto do dia livre\n- A noite aproveite a bucólica e charmosa vila com restaurantes e música ao vivo."
+          "titulo": "Galinhos/  Natal",
+          "texto": "17/09/2027 - Sexta\n07:30- inicio café da manhã\nmanhã livre\n11:00- inicio check in \n12:00-almoço\n13:00- traslado para Natal\n17:00 - horário previsto de chegada\nCheck in \nLivre\n\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 6",
-          "titulo": "Passeio",
-          "texto": "Após café da manhã,  saída Passeio de Buggy em Galinhos."
+          "titulo": "Natal",
+          "texto": "18/09/2027 - Sábado\n07:00- início café da manhã\n08:00- City tour histórico com passeio no rio Potengi\n16:30 - horário previsto de retorno\nLivre\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 7",
-          "titulo": "Retorno para Natal",
-          "texto": "Após café da manhã, Check out em galinhos e retorno a Ponta Negra\n- Resto do dia livre."
+          "titulo": "Natal",
+          "texto": "19/09/2027 - Domingo\n07:00- inicio café da manhã\n08:00- passeio Litoral Sul\n16:30 - horário previsto de retorno\nLivre\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 8",
-          "titulo": "Retorno Para o Rio",
-          "texto": "Transfer Out Hotel - aeroporto Natal\n- Transfer Out aeroporto RJ - Cabo Frio\n- Fim dos nossos serviços."
+          "titulo": "Natal / Rio",
+          "texto": "20/09/2027- Segunda\nCafé da manhã\n08:00- inicio check out e transfer aeroporto Natal\n11:30- horário previsto decolagem\n16:05- horário previsto pouso\n16:40- traslado Cabo Frio\n18:00- parada lanche ou jantar\n21:30- horário previsto de chegada em Cabo Frio\n\n"
         }
       ],
       "saida": "Saídas de Região dos Lagos, Barra de São João, Rio das Ostras (traslado ao aeroporto) e Rio de Janeiro",
@@ -173,36 +174,37 @@
       "preco_antigo": null,
       "id": "segredos-potiguar",
       "parcelas": 12,
-      "valor_parcela": 532
+      "valor_parcela": 547
     },
     {
       "destaque": true,
       "inclui": [
-        "Passagens aéreas",
-        "Traslados aeroporto–hotel–aeroporto",
-        "05 Diárias em João Pessoa - Hotel Laguna",
+        "Passagem aérea ida e volta",
+        "Transfers aeroporto–hotel–aeroporto",
+        "05 Diárias em João Pessoa - Hotel Laguna café da manhã",
         "City Tour Centro Histórico",
         "Passeio Litoral Norte (Catamarã Areia Vermelha e Pôr do sol na praia do Jacaré) ",
         "Passeio Litoral Sul (Tambaba e Coqueirinho)",
         "Seguro viagem",
         "Assistência 24h da nossa equipe",
-        "Guia Credenciado Acompanhando o Grupo"
+        "Grupo com Guia Credenciado "
       ],
       "regiao": "Nordeste",
       "nao_inclui": [
         "Refeições não mencionadas",
         "Passeios opcionais",
         "Despesas pessoais",
-        "Despacho de bagagens"
+        "Despacho de bagagens",
+        "Taxas de Turismo"
       ],
       "destino": "João Pessoa",
       "datas": "18 a 24/10/2027",
-      "descricao": "João Pessoa é um dos destinos mais encantadores do Nordeste brasileiro. A capital paraibana reúne praias de águas mornas, áreas verdes, paisagens naturais preservadas e uma atmosfera tranquila, ideal para quem deseja aproveitar dias de descanso e passeios inesquecíveis.\n\nO roteiro começa com a descoberta do litoral sul, região conhecida por suas praias paradisíacas, falésias, coqueirais e cenários naturais impressionantes.\n\nUm dos grandes destaques da viagem é a visita às piscinas naturais do Seixas. Localizadas em uma área de recifes próxima à costa, elas proporcionam uma experiência diferenciada: o passeio de barco permite chegar a águas cristalinas, onde é possível observar a vida marinha e aproveitar momentos de banho em meio à natureza.\n\nA programação também inclui um city tour por João Pessoa, permitindo conhecer a cidade, seus principais pontos turísticos e sua riqueza histórica e cultural.\n\nNa sequência, o passeio pelo litoral norte apresenta outras paisagens da região, complementando a experiência com praias e cenários de grande beleza.\n\nOutro momento especial será o passeio de barco até Areia Vermelha, um banco de areia que surge em meio ao mar durante a maré baixa, formando uma espécie de ilha temporária de águas rasas e transparentes. É uma das experiências mais conhecidas da região de Cabedelo.\n\nO grande diferencial desse roteiro é a possibilidade de conhecer diferentes trechos do litoral paraibano, combinando praias, piscinas naturais, passeios náuticos e atrações culturais em uma única viagem.",
-      "preco": 5307,
-      "duracao": "5 noites",
+      "descricao": "Descubra a magia de João Pessoa: o paraíso de águas mornas e tranquilidade no Nordeste! \n\nSe você busca o equilíbrio perfeito entre descanso, natureza preservada e passeios inesquecíveis, a capital paraibana é o seu próximo destino. Preparamos um roteiro completo para você viver o melhor da Paraíba sem se preocupar com nada!\n\nConfira tudo o que você vai viver nessa viagem:\n\n• Encantos do Litoral Sul: Explore praias paradisíacas emolduradas por falésias coloridas, coqueirais a perder de vista e cenários de tirar o fôlego.\n\n• Piscinas Naturais do Seixas: Embarque em um passeio até os recifes de corais e mergulhe em águas cristalinas repletas de peixinhos coloridos — uma experiência única em meio à natureza.\n\n• Ilha de Areia Vermelha: Viva a emoção de pisar em um banco de areia que surge no meio do mar durante a maré baixa em Cabedelo, cercado por águas rasas e transparentes.\n\n• Descobertas no Litoral Norte: Encante-se com novos ângulos da costa paraibana, revelando praias tranquilas e paisagens surpreendentes.\n\n• City Tour Histórico e Cultural: Conheça a alma de João Pessoa, passando pelos principais pontos turísticos e mergulhando na história de uma das cidades mais verdes e acolhedoras do Brasil.\n\nPor que escolher este roteiro?\n\nEle reúne, em uma única viagem, o que há de mais especial no litoral paraibano: praias deslumbrantes, piscinas naturais, passeios de barco e cultura local, tudo com o ritmo leve que as suas férias merecem.",
+      "preco": 5452,
+      "duracao": "7 dias e 6 noites",
       "imagem": "/images/uploads/jp.jpg",
       "novidade": true,
-      "resumo": "Uma viagem para conhecer as belezas do litoral paraibano, com praias de águas cristalinas, piscinas naturais, passeios de barco e paisagens que combinam o verde da natureza com o azul do mar.",
+      "resumo": "Já imaginou mergulhar nas águas cristalinas e mornas do litoral paraibano?\nPrepare-se para viver dias inesquecíveis em um verdadeiro paraíso onde o verde exuberante da natureza encontra o azul infinito do mar. Este roteiro foi pensado nos mínimos detalhes para você desacelerar, renovar as energias e colecionar memórias incríveis.",
       "galeria": [
         "/images/uploads/jp.jpg",
         "/images/uploads/j.jpg",
@@ -211,37 +213,37 @@
       "roteiro": [
         {
           "dia": "Dia 1",
-          "titulo": "Saída para o Rio",
-          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+          "titulo": "Cabo Frio / Rio",
+          "texto": "18/10/2027 – Segunda feira \n15:00- Saída de Cabo Frio\n18:00- Parada jantar \n20:00- Horário previsto de chegada Ibis SDU ou similares \nCheck in \nDescanso\n\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 2",
-          "titulo": "Saída do Rio para João Pessoa",
-          "texto": "- transfer do hotel Ibis até o aeroporto\n- Saída do Rio\n- Chegada em João Pessoa\n- Check in Hotel Laguna\n- Resto do dia livre\n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo."
+          "titulo": "Rio / João Pessoa",
+          "texto": "19/10/2027 - Terça feira\ncafé da manhã\ncheck in\ntraslado para o aeroporto internacional do Galeão\ntransfer in aeroporto internacional João Pessoa  - Hotel Laguna Praia ou similares\ninício check in \nLivre\n\nRefeições e bebidas não inclusas\n"
         },
         {
           "dia": "Dia 3",
-          "titulo": "Passeio",
-          "texto": "Após café da manha, passeio Litoral Norte\n- Litoral Norte (Catamarã Areia Vermelha e Pôr do sol na praia do Jacaré) \n- Retorno \n- Resto do dia livre \n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo"
+          "titulo": "João Pessoa",
+          "texto": "20/10/2027 - Quarta feira\nApós café da manha, passeio Litoral Norte\n- Litoral Norte (Catamarã Areia Vermelha e Pôr do sol na praia do Jacaré) \n- Retorno \n- Resto do dia livre \n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo"
         },
         {
           "dia": "Dia 4",
-          "titulo": "Passeio",
-          "texto": "- Após café da manha, passeio Litoral Sul (Tambaba e Coqueirinho)\n- Retorno \n- Resto do dia livre \n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo"
+          "titulo": "João Pessoa",
+          "texto": "25/10/2027 - Quinta feira\n- Após café da manha, passeio Litoral Sul (Tambaba e Coqueirinho)\n- Retorno \n- Resto do dia livre \n- A noite aproveite a orla de João Pessoa com restaurantes com música ao vivo"
         },
         {
           "dia": "Dia 5",
-          "titulo": "Passeio",
-          "texto": "Após Café da Manhã, City Tour Centro Histórico\n- Resto do dia livre "
+          "titulo": "João Pessoa",
+          "texto": "26/10/2027 - Sexta feira\nApós Café da Manhã, City Tour Centro Histórico\n- Resto do dia livre "
         },
         {
           "dia": "Dia 6",
-          "titulo": "Livre",
-          "texto": "Dia livre para conhecer João Pessoa"
+          "titulo": "João Pessoa",
+          "texto": "27/10/2027 - Sábado\nDia livre para conhecer João Pessoa"
         },
         {
           "dia": "Dia 7",
-          "titulo": "Retorno ao Rio",
+          "titulo": "João Pessoa / Rio",
           "texto": "- Transfer Out Hotel - aeroporto João Pessoa\n\n- Transfer Out aeroporto RJ - Cabo Frio\n\n- Retorno a cidade de origem\n\n- Fim dos nossos serviços."
         }
       ],
@@ -254,32 +256,35 @@
       "preco_antigo": null,
       "id": "entre-o-verde-e-o-mar",
       "parcelas": 12,
-      "valor_parcela": 512
+      "valor_parcela": 537
     },
     {
       "destaque": true,
       "inclui": [
         "Passagens Aéreas",
-        "Traslado aeroporto-hotel-aeroporto",
-        "Transporte Ida e volta Cabo Frio- aeroportos RJ;   ",
+        "Transfers aeroporto-hotel-aeroporto",
+        "Translados Ilheus / Maraú / Ilhéus   ",
         "05 Diárias em Barra Grande - BA na Pousada Canto do Sol (café da manhã)",
         "Passeio em 5 Ilhas + cachoeira de lancha",
         "Passeio de Jardineira com pôr do Sol na Ponta do Mutá",
         "Assistência 24 hs de Nossa Equipe",
         "Guia Credenciado Acompanhando o Grupo",
-        "Seguro Viagem"
+        "Seguro Viagem",
+        "01 pernoite RJ Ibis Santos Dumont ou similares",
+        "01 pernoite em Ilhéus Praia Hotel ou similares"
       ],
       "regiao": "Nordeste",
       "nao_inclui": [
-        "Refeições não mencionadas",
+        "Refeições e bebidas",
         "Passeios opcionais",
-        "Despesas pessoais"
+        "Despesas pessoais",
+        "Taxas de turismo"
       ],
-      "destino": "Penísula de Maraú e Boipeba",
+      "destino": "Penísula de Maraú ",
       "datas": "24 a 30/11/2027",
-      "descricao": "A Península de Maraú é um dos destinos mais especiais do litoral da Bahia. Conhecida por suas praias de águas transparentes, coqueirais, piscinas naturais e paisagens preservadas, a região oferece uma experiência diferenciada para quem busca tranquilidade e contato com a natureza.\n\nUm dos grandes atrativos da península são suas praias, que apresentam cenários variados, desde extensas faixas de areia cercadas por coqueiros até piscinas naturais formadas entre os recifes durante a maré baixa.\n\nO roteiro também prevê um passeio pelas cinco ilhas, proporcionando a oportunidade de conhecer diferentes paisagens e ambientes naturais da região. É uma experiência especialmente interessante para contemplar a diversidade do litoral baiano e aproveitar o contato com o mar.\n\nOutro diferencial é o passeio de jardineira, um meio de transporte tradicional em algumas regiões turísticas da Bahia, que permite percorrer caminhos locais e conhecer melhor os arredores.\n\nA região de Boipeba, também mencionada no título do roteiro, é conhecida por suas praias preservadas, vilarejos tranquilos e rica biodiversidade. É um destino de forte apelo ecológico, com manguezais, coqueirais e piscinas naturais.\n\nA combinação entre esses cenários torna a viagem especialmente atrativa para quem deseja conhecer um lado mais preservado e autêntico do litoral nordestino.",
+      "descricao": "Descubra o paraíso intocado da Bahia: Península de Maraú!\n\nPrepare-se para viver dias inesquecíveis em um dos refúgios mais exclusivos e preservados do litoral nordestino. Esqueça os destinos lotados e permita-se mergulhar na verdadeira essência da Bahia, onde o ritmo é ditado pela natureza e cada cenário parece uma pintura.\n\nO que torna essa experiência única:\n\n• A magia da Península de Maraú: Encante-se com quilômetros de coqueirais, praias de águas transparentes e piscinas naturais espetaculares que se formam entre os recifes na maré baixa — o cenário perfeito para relaxar e renovar as energias.\n\n• O encanto autêntico de Boipeba: Explore vilarejos tranquilos, manguezais, praias desertas e piscinas naturais em um destino ecológico de tirar o fôlego, feito para quem busca paz e conexão real com a natureza.\n\n• Passeio pelas Cinco Ilhas: Navegue por águas calmas e descubra a impressionante diversidade do litoral baiano, conhecendo ilhas paradisíacas e paisagens exclusivas em um único dia.\n\n• Aventura de Jardineira: Viva a cultura local de um jeito autêntico e divertido a bordo da tradicional jardineira, percorrendo trilhas e caminhos que revelam os segredos mais bonitos da região.\n\nÉ a viagem perfeita para você se desconectar da rotina, descansar à beira-mar e colecionar memórias em um lado da Bahia que poucos têm o privilégio de conhecer tão de perto",
       "preco": 5462,
-      "duracao": "5 noites",
+      "duracao": "7 dias e 6 noites",
       "imagem": "/images/uploads/m.jpg",
       "novidade": false,
       "resumo": "Uma viagem para conhecer algumas das paisagens mais preservadas do litoral baiano, com praias paradisíacas, piscinas naturais, ilhas e passeios em meio à natureza. Uma experiência que combina descanso, aventura e contato com o ambiente natural.",
@@ -291,32 +296,37 @@
       "roteiro": [
         {
           "dia": "Dia 1",
-          "titulo": "Saída e chegada",
-          "texto": "- Em horário a combinar,  saída para o Rio \n- Pernoite no Ibis para facilitar a ida até o aeroporto e não ficar cansativo"
+          "titulo": "Cabo Frio / Rio",
+          "texto": "24/11/2027 – Quarta feira\n15:00- Saída de Cabo Frio\n18:00- Parada jantar \n20:00- Horário previsto de chegada Ibis SDU ou similares \nCheck in \nDescanso\n\nRefeições e bebidas não inclusas"
         },
         {
           "dia": "Dia 2",
-          "titulo": "Saída do Rio para Ilhéus",
-          "texto": "- Transfer do hotel Ibis para o aeroporto\n- Saída do Rio\n- Chegada em Ilhéus e Inicio de Transfers e Traslados (privativo).\n- Chegada a Camamu e embarque lancha rápida até Barra Grande (aproximadamente 30 min travessia)\n- Check in Pousada Canto do Sol\n- Resto do dia livre\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
+          "titulo": "Rio / Ilhéus / Maraú",
+          "texto": "25/11/2027 – Quinta feira\n- Transfer do hotel Ibis para o aeroporto\n- Saída do Rio\n- Chegada em Ilhéus e Inicio de Transfers e Traslados (privativo).\n- Chegada a Camamu e embarque lancha rápida até Barra Grande (aproximadamente 30 min travessia)\n- Check in Pousada Canto do Sol\n- Resto do dia livre\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
         },
         {
           "dia": "Dia 3",
-          "titulo": "Passeio",
-          "texto": "Após café da manha, passeio de lancha 5 ilhas + cachoeira\n- Retorno a Pousada\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo.\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
+          "titulo": "Maraú",
+          "texto": "26/11/2027 – Sexta feira\nApós café da manha, passeio de lancha 5 ilhas + cachoeira\n- Retorno a Pousada\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo.\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
         },
         {
           "dia": "Dia 4",
-          "titulo": "Passeio",
-          "texto": "Após café da manha, passeio de Jardineira pelas belas praias com pôr do sol na Ponta do Mutá\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
+          "titulo": "Maraú",
+          "texto": "27/11/2027 – Sábado\nApós café da manha, passeio de Jardineira pelas belas praias com pôr do sol na Ponta do Mutá\n- A noite aproveite o bucólico e charmoso Centro Barra Grande com restaurantes com música ao vivo."
         },
         {
           "dia": "Dia 5",
-          "titulo": "Dia Livre",
-          "texto": "Dia LIvre para aproveitar mais de Barra Grande."
+          "titulo": "Maraú",
+          "texto": "28/11/2027 – Domingo\nDia Livre para aproveite para aproveitar as praias de Maraú."
         },
         {
           "dia": "Dia 6",
-          "titulo": "Retorno ao Rio",
+          "titulo": "Maraú/ Ilheus",
+          "texto": "29/11/2027 – Segunda\nCafé da Manhã\nAlmoço \nInicio traslado Maraú- Ilheus\nCheck in e pernoite em Ilhéus\n"
+        },
+        {
+          "dia": "Dia 7",
+          "titulo": "Ilheus / Rio",
           "texto": "- Transfer Out Hotel - aeroporto Ilhéus\n- Transfer Out aeroporto RJ - Cabo Frio\n- Retorno a cidade de origem\n- Fim dos nossos serviços."
         }
       ],
